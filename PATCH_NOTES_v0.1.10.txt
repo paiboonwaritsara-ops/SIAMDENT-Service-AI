@@ -1,0 +1,37 @@
+SIAMDENT Service AI • PHOTO REFERENCE PATCH v0.1.10
+
+BASE: v0.1.8 3D accepted 10/10. v0.1.9 model profile 8/10 passed; 2 checks remain untested.
+
+FILES TO UPLOAD
+- photo-guide.html   (NEW standalone page)
+- PATCH_NOTES_v0.1.10.txt  (NEW release note; does not replace older notes)
+
+DO NOT delete or replace: index.html, sx3000ii.html, models.html, sx3000ii.json, other assets.
+
+UPDATED
+- Photo reference checklist with 6 external angles for confirmed SX3000 II
+- Local preview via browser file input; image files are not uploaded
+- Completion checkmarks saved locally; copyable progress report
+- Strong privacy and safe-photography guidance
+
+LIMITS
+- Photos are not permanently stored; page reload clears previews
+- Does not identify internals or act as an OEM service manual
+- No changes to accepted Canvas 3D viewer
+- Needs user acceptance on iPad
+
+PENDING v0.1.9 ACCEPTANCE
+- Item 6: selecting parts changes corresponding description
+- Item 8: five-item checklist updates and resets
+
+NEXT
+- Verify v0.1.9 remaining 2 checks
+- Verify photo-guide on iPad
+- Collect authorized external reference images
+- Validate exact equipment configuration against manufacturer manuals before building updated 3D geometry
+
+COMMIT
+feat: add SX3000 II photo reference checklist v0.1.10
+
+TEST
+https://paiboonwaritsara-ops.github.io/SIAMDENT-Service-AI/photo-guide.html?v=0.1.10
